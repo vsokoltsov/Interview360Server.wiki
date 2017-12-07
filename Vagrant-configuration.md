@@ -13,6 +13,9 @@ Then, connect to VM via `vagrant ssh` and then execute
 * `cd ~/im/app`
 * `pm migrate`
 
+## Environment variables
+
+* create `settings.yml` file with the same keys as `.env.sample`in the root.
 
 ## Run server
 
