@@ -15,6 +15,11 @@
 * docker-machine ssh
 * sudo sysctl -w vm.max_map_count=262144
 
+## Environment variables
+
+* create `.env` file with the same keys as `.env.sample`in the root.
+
+
 ## Testing
 
 * `docker-compose run --rm app bash -c "cd app && python manage.py test"`
