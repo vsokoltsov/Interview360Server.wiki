@@ -12,8 +12,8 @@
 
 **NOTICE**: The `vm.max_map_count` kernel of `elasticsearch` setting needs to be set to at least
 262144 for production use. Depending on your platform:
-* docker-machine ssh
-* sudo sysctl -w vm.max_map_count=262144
+* `docker-machine ssh`
+* `sudo sysctl -w vm.max_map_count=262144`
 
 ## Environment variables
 
