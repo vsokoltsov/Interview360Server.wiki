@@ -7,7 +7,7 @@
 
 ## Run server
 
-* Django server with `ipdb` debug - `docker-compose run --service-ports --rm web python app/manage.py runserver 0.0.0.0:80`
+* Django server with `ipdb` debug - `docker-compose run --service-ports --rm app python app/manage.py runserver 0.0.0.0:80`
 * Watching logs of other services - `docker-compose logs -f`
 
 **NOTICE**: The `vm.max_map_count` kernel of `elasticsearch` setting needs to be set to at least
